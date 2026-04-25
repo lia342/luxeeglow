@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeGlow Beauty Salon</title>
+  <meta name="description" content="LuxeGlow Beauty Salon - Luxury beauty services for hair, nails, skincare, and makeup." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(244, 114, 182, 0.16), transparent 30%),
+        radial-gradient(circle at top right, rgba(251, 191, 36, 0.12), transparent 28%),
+        linear-gradient(180deg, #fffafc 0%, #fff 50%, #fff7fb 100%);
+    }
+    .glass {
+      background: rgba(255,255,255,0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.6);
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #db2777, #f59e0b);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .section-fade {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .section-fade.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .floating {
+      animation: floating 6s ease-in-out infinite;
+    }
+    @keyframes floating {
+      0%,100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    .shine {
+      position: relative;
+      overflow: hidden;
+    }
+    .shine::after {
+      content: "";
+      position: absolute;
+      top: -120%;
+      left: -50%;
+      width: 40%;
+      height: 300%;
+      transform: rotate(25deg);
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.55), transparent);
+      transition: transform .8s ease;
+    }
+    .shine:hover::after {
+      transform: translateX(380%) rotate(25deg);
+    }
+  </style>
+</head>
+<body class="text-slate-800">
+  <header class="sticky top-0 z-50">
+    <nav class="glass mx-auto mt-4 max-w-7xl rounded-full px-4 sm:px-6 py-3 shadow-lg">
+      <div class="flex items-center justify-between">
+        <a href="#home" class="text-xl font-bold tracking-tight">
+          <span class="gradient-text">LuxeGlow</span>
+        </a>
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="#about" class="hover:text-pink-600 transition">About</a>
+          <a href="#services" class="hover:text-pink-600 transition">Services</a>
+          <a href="#gallery" class="hover:text-pink-600 transition">Gallery</a>
+          <a href="#testimonials" class="hover:text-pink-600 transition">Testimonials</a>
+          <a href="#contact" class="hover:text-pink-600 transition">Contact</a>
+        </div>
+        <a href="#booking" class="shine rounded-full bg-gradient-to-r from-pink-500 to-amber-400 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-pink-200 transition hover:scale-105">
+          Book Now
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="relative overflow-hidden px-4 pt-12 sm:pt-20 pb-16 sm:pb-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
+        <div class="section-fade">
+          <div class="mb-4 inline-flex items-center gap-2 rounded-full bg-pink-50 px-4 py-2 text-sm font-medium text-pink-700 ring-1 ring-pink-100">
+            ✨ Hair • Nails • Skincare • Makeup
+          </div>
+          <h1 class="max-w-xl text-4xl font-extrabold leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
+            Glow with <span class="gradient-text">Confidence</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
+            Luxury beauty services designed to bring out your natural beauty.
+          </p>
+          <p class="mt-2 text-slate-500">📍 Book your appointment today</p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="#booking" class="shine rounded-full bg-slate-900 px-7 py-3.5 text-center font-semibold text-white shadow-lg shadow-slate-200 transition hover:-translate-y-0.5 hover:bg-slate-800">
+              Book Now
+            </a>
+            <a href="#services" class="rounded-full border border-slate-200 bg-white px-7 py-3.5 text-center font-semibold text-slate-700 shadow-sm transition hover:border-pink-300 hover:text-pink-600">
+              Explore Services
+            </a>
+          </div>
+          <div class="mt-10 grid max-w-lg grid-cols-3 gap-4">
+            <div class="glass rounded-2xl p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-pink-600">5★</div>
+              <div class="text-sm text-slate-500">Client Experience</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-pink-600">100%</div>
+              <div class="text-sm text-slate-500">Personalized Care</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-pink-600">Luxury</div>
+              <div class="text-sm text-slate-500">Beauty Services</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-fade relative">
+          <div class="floating relative mx-auto max-w-md">
+            <div class="absolute -top-8 -left-8 h-24 w-24 rounded-full bg-pink-200/50 blur-2xl"></div>
+            <div class="absolute -bottom-8 -right-8 h-24 w-24 rounded-full bg-amber-200/50 blur-2xl"></div>
+            <div class="glass rounded-[2rem] p-3 shadow-2xl shadow-pink-100">
+              <img
+                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80"
+                alt="Elegant salon interior"
+                class="h-[500px] w-full rounded-[1.5rem] object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-fade px-4 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-600">About Us</p>
+          <h2 class="mt-3 text-3xl font-bold sm:text-4xl">Beauty that feels as good as it looks</h2>
+          <p class="mt-6 text-lg leading-8 text-slate-600">
+            At <span class="font-semibold text-slate-800">LuxeGlow Beauty Salon</span>, we believe beauty is more than just appearance—it’s confidence, self-care, and feeling your best every day.
+            Our team of experienced professionals is dedicated to providing personalized services using high-quality products and the latest techniques. Whether you’re here for a quick refresh or a full transformation, we make sure you leave feeling radiant.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section-fade px-4 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-600">Our Services</p>
+          <h2 class="mt-3 text-3xl font-bold sm:text-4xl">Everything you need to shine</h2>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <div class="glass rounded-3xl p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="text-3xl">💇‍♀️</div>
+            <h3 class="mt-4 text-xl font-semibold">Hair Services</h3>
+            <ul class="mt-4 space-y-2 text-slate-600">
+              <li>• Haircuts & Styling</li>
+              <li>• Hair Coloring & Highlights</li>
+              <li>• Blowouts</li>
+              <li>• Hair Treatments</li>
+            </ul>
+          </div>
+
+          <div class="glass rounded-3xl p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="text-3xl">💅</div>
+            <h3 class="mt-4 text-xl font-semibold">Nail Services</h3>
+            <ul class="mt-4 space-y-2 text-slate-600">
+              <li>• Manicure & Pedicure</li>
+              <li>• Gel & Acrylic Nails</li>
+              <li>• Nail Art</li>
+            </ul>
+          </div>
+
+          <div class="glass rounded-3xl p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="text-3xl">🧖‍♀️</div>
+            <h3 class="mt-4 text-xl font-semibold">Skincare</h3>
+            <ul class="mt-4 space-y-2 text-slate-600">
+              <li>• Facials</li>
+              <li>• Deep Cleansing Treatments</li>
+              <li>• Anti-aging Treatments</li>
+            </ul>
+          </div>
+
+          <div class="glass rounded-3xl p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="text-3xl">💄</div>
+            <h3 class="mt-4 text-xl font-semibold">Makeup</h3>
+            <ul class="mt-4 space-y-2 text-slate-600">
+              <li>• Everyday Makeup</li>
+              <li>• Bridal Makeup</li>
+              <li>• Special Occasion Looks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-fade px-4 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-8 lg:grid-cols-2">
+          <div class="rounded-3xl bg-slate-900 p-8 text-white shadow-xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-300">Why Choose Us</p>
+            <h2 class="mt-3 text-3xl font-bold">A salon experience made for you</h2>
+            <div class="mt-8 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl bg-white/10 p-4">✔ Professional & certified staff</div>
+              <div class="rounded-2xl bg-white/10 p-4">✔ High-quality products</div>
+              <div class="rounded-2xl bg-white/10 p-4">✔ Relaxing and clean environment</div>
+              <div class="rounded-2xl bg-white/10 p-4">✔ Personalized experience for every client</div>
+            </div>
+          </div>
+
+          <div class="glass rounded-3xl p-8 shadow-xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-600">Quick Booking</p>
+            <h3 class="mt-3 text-2xl font-bold">Choose your service</h3>
+            <form id="booking" class="mt-6 space-y-4">
+              <input type="text" placeholder="Your Name" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-pink-400" />
+              <input type="email" placeholder="Email Address" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-pink-400" />
+              <select class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-pink-400">
+                <option>Hair Services</option>
+                <option>Nail Services</option>
+                <option>Skincare</option>
+                <option>Makeup</option>
+              </select>
+              <button type="submit" class="shine w-full rounded-2xl bg-gradient-to-r from-pink-500 to-amber-400 px-6 py-3.5 font-semibold text-white shadow-lg shadow-pink-100 transition hover:scale-[1.01]">
+                Book Your Appointment
+              </button>
+              <p id="bookingMessage" class="hidden text-sm font-medium text-green-600">Thanks! Your booking request has been received.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section-fade px-4 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-600">Gallery</p>
+          <h2 class="mt-3 text-3xl font-bold sm:text-4xl">A glimpse of elegance</h2>
+        </div>
+        <div class="mt-10">
+          <div class="glass overflow-hidden rounded-[2rem] p-3 shadow-xl">
+            <img
+              src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1400&q=80"
+              alt="Beautiful salon styling result"
+              class="h-[260px] sm:h-[420px] w-full rounded-[1.5rem] object-cover transition duration-700 hover:scale-[1.03]"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section-fade px-4 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-600">Testimonials</p>
+          <h2 class="mt-3 text-3xl font-bold sm:text-4xl">Loved by our clients</h2>
+        </div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <div class="glass rounded-3xl p-6 shadow-md">
+            <p class="text-lg text-amber-400">⭐</p>
+            <p class="mt-4 text-slate-600">“Amazing service! I felt so relaxed and loved my new look.”</p>
+          </div>
+          <div class="glass rounded-3xl p-6 shadow-md">
+            <p class="text-lg text-amber-400">⭐</p>
+            <p class="mt-4 text-slate-600">“Best salon experience I’ve ever had!”</p>
+          </div>
+          <div class="glass rounded-3xl p-6 shadow-md">
+            <p class="text-lg text-amber-400">⭐</p>
+            <p class="mt-4 text-slate-600">“Professional team and beautiful results every time.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-fade px-4 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-8 lg:grid-cols-2">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-600">Contact Us</p>
+            <h2 class="mt-3 text-3xl font-bold sm:text-4xl">Visit LuxeGlow</h2>
+            <div class="mt-8 space-y-4 text-slate-600 text-lg">
+              <p>📍 Location: Your salon address</p>
+              <p>📞 Phone: Your number</p>
+              <p>📧 Email: Your email</p>
+              <div>
+                <p>⏰ Opening Hours:</p>
+                <p class="mt-2">Mon–Sat: 10 AM – 8 PM</p>
+                <p>Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass rounded-3xl p-8 shadow-xl">
+            <h3 class="text-2xl font-bold">Send us a message</h3>
+            <form id="contactForm" class="mt-6 space-y-4">
+              <input type="text" placeholder="Full Name" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-pink-400" />
+              <input type="email" placeholder="Email Address" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-pink-400" />
+              <textarea rows="4" placeholder="Your Message" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-pink-400"></textarea>
+              <button type="submit" class="rounded-2xl bg-slate-900 px-6 py-3.5 font-semibold text-white transition hover:bg-slate-800">
+                Send Message
+              </button>
+              <p id="contactMessage" class="hidden text-sm font-medium text-green-600">Message sent successfully.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-4 pb-20 pt-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="rounded-[2rem] bg-gradient-to-r from-pink-500 to-amber-400 px-6 py-12 text-center text-white shadow-2xl shadow-pink-100 sm:px-10">
+          <h2 class="text-3xl font-bold sm:text-4xl">Ready to look and feel your best?</h2>
+          <a href="#booking" class="mt-6 inline-block rounded-full bg-white px-8 py-3.5 font-semibold text-slate-900 shadow-lg transition hover:scale-105">
+            Book Your Appointment Now
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200/70 px-4 py-8 text-center text-sm text-slate-500">
+    © 2026 LuxeGlow Beauty Salon. All rights reserved.
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.section-fade').forEach(el => observer.observe(el));
+
+    document.getElementById('booking').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('bookingMessage').classList.remove('hidden');
+      this.reset();
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('contactMessage').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
